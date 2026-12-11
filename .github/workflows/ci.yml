@@ -18,6 +18,6 @@ jobs:
         with:
           node-version: lts/*
           cache: npm
-      - run: npm ci && npm install --no-save typescript vue-tsc
+      - run: npm ci && npm install --no-save typescript@^5 vue-tsc
       - run: npx nuxi typecheck
       - run: npm run build
