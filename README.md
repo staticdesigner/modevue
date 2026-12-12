@@ -9,7 +9,7 @@ The theme is based on the [Material Design Specification](https://material.io/gu
 ## 🚀 Key Modernization Highlights
 
 - **Nuxt v4 Upgrade**: Fully migrated to Nuxt 4 with a clean target compatibility layout. The application source code has been consolidated into the standard `app/` folder.
-- **Vuetify v4 Migration**: Replaced Vuetify 2 components, icons, theme configurations, and grid utilities with modern Vuetify v4 features. 
+- **Vuetify v4 Migration**: Replaced Vuetify 2 components, icons, theme configurations, and grid utilities with modern Vuetify v4 features.
 - **Vue 3 Composition API**: Rewrote layouts, pages, and components using the type-safe `<script setup lang="ts">` style.
 - **TypeScript Native**: Integrated strict type checking with a customized `tsconfig.json`.
 - **Performance & Security**: Wiped out outdated packages (like `node-sass`, `fibers`, and Webpack loaders) and migrated to **Vite** compilation. Vulnerability count is reduced to **0**.
@@ -18,6 +18,11 @@ The theme is based on the [Material Design Specification](https://material.io/gu
 ---
 
 ## 🛠️ Build Setup
+
+### Quick Start
+```bash
+npx nuxi init -t gh:staticdesigner/modevue my-app
+```
 
 ### Prerequisites
 To build and run this application locally, you will need:
@@ -43,8 +48,6 @@ $ npm run preview
 $ npm run generate
 ```
 
----
-
 ## 🐳 Docker Setup (Alternative Running Method)
 
 If Node.js is not installed natively on your host machine, you can build and run the development or production builds using standard Docker containers:
@@ -64,7 +67,7 @@ docker run --rm -v "${PWD}:/app" -w /app node:22-alpine npm run build
 
 ---
 
-## 💻 Demo
+## 🖥️ Demo
 
 [ModeVue Live Demo](https://staticdesigner.github.io/modevue/)
 <a href="https://staticdesigner.github.io/modevue/"><img src="https://staticdesigner.github.io/modevue/dark.png"></a>
@@ -102,4 +105,4 @@ We support the last two versions of all major browsers:
 - Optimized for search engine indexation (SEO) and accessibility (ARIA).
 - Easy customization of Vuetify components.
 
-Still have **questions** about this theme? Reach out to us by [email](mailto:staticdesigner.in@gmail.com).
+Maintained by [Crescfirma](https://crescfirma.com) — still have **questions** about this theme? Reach out to us by [email](mailto:staticdesigner.in@gmail.com).
