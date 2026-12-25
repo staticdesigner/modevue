@@ -105,4 +105,4 @@ We support the last two versions of all major browsers:
 - Optimized for search engine indexation (SEO) and accessibility (ARIA).
 - Easy customization of Vuetify components.
 
-Maintained by [Crescfirma](https://crescfirma.com) — still have **questions** about this theme? Reach out to us by [email](mailto:staticdesigner.in@gmail.com).
+Still have **questions** about this theme? Reach out to us by [email](mailto:staticdesigner.in@gmail.com).
