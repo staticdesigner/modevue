@@ -48,6 +48,33 @@ $ npm run preview
 $ npm run generate
 ```
 
+### Development & Scripts
+
+All scripts are defined in `package.json` and run with npm:
+
+| Script | Command | What it does |
+| --- | --- | --- |
+| `dev` | `npm run dev` | Start the Nuxt development server with hot reload (http://localhost:3000 by default). |
+| `build` | `npm run build` | Build the app for production into `.output/`. |
+| `generate` | `npm run generate` | Prerender the app as a static site. |
+| `preview` | `npm run preview` | Preview the production build from `npm run build` locally. |
+| `postinstall` | runs automatically on `npm install` | Applies `scripts/patch-vuetify.js`, then runs `nuxt prepare` to generate the `.nuxt/` types and configuration. You normally do not run this by hand. |
+
+There is no dedicated `type-check` script yet. TypeScript is configured by
+`tsconfig.json`, and `npm install` (via `postinstall` / `nuxt prepare`)
+generates the Nuxt type definitions your editor uses, so type errors surface
+in the editor while you develop.
+
+#### Environment variables
+
+No `.env` file or environment variables are required for local development.
+The code reads only these two, both optional and normally set for you:
+
+| Variable | Effect |
+| --- | --- |
+| `GITHUB_ACTIONS` | When `true` (set automatically by GitHub Actions), `nuxt.config.ts` serves the app under the `/modevue/` base path for GitHub Pages. Locally it is unset and the base path is `/`. |
+| `NODE_ENV` | Read by `scripts/patch-vuetify.js` during `postinstall`; npm/Nuxt set it (`development` for `npm run dev`, `production` for builds). |
+
 ## 🐳 Docker Setup (Alternative Running Method)
 
 If Node.js is not installed natively on your host machine, you can build and run the development or production builds using standard Docker containers:
